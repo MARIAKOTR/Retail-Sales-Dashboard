@@ -1,0 +1,1144 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='retail_sales_cleaned' inline='true' name='federated.056m50p1bxk7p318zg1aw1msjyp0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='retail_sales_cleaned' name='textscan.1xrgmjn1rzuqk519auy570fib95n'>
+            <connection class='textscan' directory='C:/Users/maria/OneDrive/Desktop/Data Analysis/Retail-Sales-Dashboard/data/cleaned' filename='retail_sales_cleaned.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1xrgmjn1rzuqk519auy570fib95n' name='retail_sales_cleaned.csv' table='[retail_sales_cleaned#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='el_GR' separator=';'>
+            <column datatype='integer' name='transaction_id' ordinal='0' />
+            <column datatype='date' name='date' ordinal='1' />
+            <column datatype='string' name='customer_id' ordinal='2' />
+            <column datatype='string' name='gender' ordinal='3' />
+            <column datatype='integer' name='age' ordinal='4' />
+            <column datatype='string' name='product_category' ordinal='5' />
+            <column datatype='integer' name='quantity' ordinal='6' />
+            <column datatype='integer' name='price_per_unit' ordinal='7' />
+            <column datatype='integer' name='total_amount' ordinal='8' />
+            <column datatype='string' name='unnamed:_9' ordinal='9' />
+            <column datatype='string' name='month' ordinal='10' />
+            <column datatype='integer' name='year' ordinal='11' />
+            <column datatype='integer' name='calculated_total' ordinal='12' />
+            <column datatype='boolean' name='total_match' ordinal='13' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;el&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;;&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;el_GR&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>transaction_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[transaction_id]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>transaction_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_id]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>customer_id</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEL_RGR' />
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEL_RGR' />
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[age]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>age</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_category]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>product_category</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEL_RGR' />
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[quantity]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>quantity</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>price_per_unit</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[price_per_unit]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>price_per_unit</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_amount]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>total_amount</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unnamed:_9</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[unnamed:_9]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>unnamed:_9</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEL_RGR' />
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEL_RGR' />
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>calculated_total</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[calculated_total]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>calculated_total</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_match</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[total_match]</local-name>
+            <parent-name>[retail_sales_cleaned.csv]</parent-name>
+            <remote-alias>total_match</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Average Transaction Value' datatype='real' name='[Calculation_2648679531450982401]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([total_amount]) / COUNTD([transaction_id])' />
+      </column>
+      <column caption='Unique Customers' datatype='integer' name='[Calculation_2648679531451207682]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([customer_id])' />
+      </column>
+      <column caption='retail_sales_cleaned.csv' datatype='table' name='[__tableau_internal_object_id__].[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]' role='measure' type='quantitative' />
+      <column datatype='string' name='[product_category]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[transaction_id]' role='dimension' type='ordinal' />
+      <column datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column-instance column='[product_category]' derivation='None' name='[none:product_category:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_17hrf6g0ha5rfe12u88vo09z1pam.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='10/27/2025 03:52:24 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>transaction_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[transaction_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>transaction_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date</remote-alias>
+              <ordinal>1</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>345</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customer_id</remote-alias>
+              <ordinal>2</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEL_RGR' />
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gender</remote-alias>
+              <ordinal>3</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEL_RGR' />
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>age</remote-alias>
+              <ordinal>4</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>47</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>product_category</remote-alias>
+              <ordinal>5</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEL_RGR' />
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>quantity</remote-alias>
+              <ordinal>6</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>price_per_unit</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[price_per_unit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>price_per_unit</remote-alias>
+              <ordinal>7</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_amount</remote-alias>
+              <ordinal>8</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>unnamed:_9</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[unnamed:_9]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>unnamed:_9</remote-alias>
+              <ordinal>9</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEL_RGR' />
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>month</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[month]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month</remote-alias>
+              <ordinal>10</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEL_RGR' />
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>11</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>calculated_total</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[calculated_total]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>calculated_total</remote-alias>
+              <ordinal>12</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_match</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[total_match]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_match</remote-alias>
+              <ordinal>13</ordinal>
+              <family>retail_sales_cleaned.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:product_category:nk]' palette='sf_bluegrass' type='palette'>
+            <map to='#51d2bb'>
+              <bucket>&quot;Electronics&quot;</bucket>
+            </map>
+            <map to='#94e7a8'>
+              <bucket>&quot;Clothing&quot;</bucket>
+            </map>
+            <map to='#c7f296'>
+              <bucket>&quot;Beauty&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Greece&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='retail_sales_cleaned.csv' id='retail_sales_cleaned.csv_BE8BAA2285D043DB81F1DDA019F4C4EC'>
+            <properties context=''>
+              <relation connection='textscan.1xrgmjn1rzuqk519auy570fib95n' name='retail_sales_cleaned.csv' table='[retail_sales_cleaned#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='el_GR' separator=';'>
+                  <column datatype='integer' name='transaction_id' ordinal='0' />
+                  <column datatype='date' name='date' ordinal='1' />
+                  <column datatype='string' name='customer_id' ordinal='2' />
+                  <column datatype='string' name='gender' ordinal='3' />
+                  <column datatype='integer' name='age' ordinal='4' />
+                  <column datatype='string' name='product_category' ordinal='5' />
+                  <column datatype='integer' name='quantity' ordinal='6' />
+                  <column datatype='integer' name='price_per_unit' ordinal='7' />
+                  <column datatype='integer' name='total_amount' ordinal='8' />
+                  <column datatype='string' name='unnamed:_9' ordinal='9' />
+                  <column datatype='string' name='month' ordinal='10' />
+                  <column datatype='integer' name='year' ordinal='11' />
+                  <column datatype='integer' name='calculated_total' ordinal='12' />
+                  <column datatype='boolean' name='total_match' ordinal='13' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_BEEA2DA6FE6246968A0BD935D015198D]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Category Breakdown' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 2 (generated)' name='[Action2_D94664D05942480B8E037DECA1878E3D]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='KPIs Overview' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Category Breakdown'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontsize='28'>CATEGORY BREAKDOWN</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='retail_sales_cleaned' name='federated.056m50p1bxk7p318zg1aw1msjyp0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.056m50p1bxk7p318zg1aw1msjyp0'>
+            <column-instance column='[product_category]' derivation='None' name='[none:product_category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total_amount]' derivation='Sum' name='[pcto:sum:total_amount:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Columns' type='PctTotal' />
+            </column-instance>
+            <column datatype='string' name='[product_category]' role='dimension' type='nominal' />
+            <column-instance column='[total_amount]' derivation='Sum' name='[sum:total_amount:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[total_amount]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]' scope='cols' value='Total Amount' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]' value='120' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-orientation' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]' value='-90' />
+            <format attr='text-format' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]' value='c#,##0&quot; €&quot;;-#,##0&quot; €&quot;' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[pcto:sum:total_amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#86bcb6' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]</rows>
+        <cols>[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]</cols>
+      </table>
+      <simple-id uuid='{1743A415-CC52-4E03-A015-F3D5BC4BE001}' />
+    </worksheet>
+    <worksheet name='KPIs Overview'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontsize='20'>KPIs Overview</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='retail_sales_cleaned' name='federated.056m50p1bxk7p318zg1aw1msjyp0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.056m50p1bxk7p318zg1aw1msjyp0'>
+            <column caption='Average Transaction Value' datatype='real' name='[Calculation_2648679531450982401]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([total_amount]) / COUNTD([transaction_id])' />
+            </column>
+            <column caption='Unique Customers' datatype='integer' name='[Calculation_2648679531451207682]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([customer_id])' />
+            </column>
+            <column datatype='string' name='[customer_id]' role='dimension' type='nominal' />
+            <column-instance column='[total_amount]' derivation='Sum' name='[sum:total_amount:vtmax:qk]' pivot='key' type='quantitative' visual-totals='Max' />
+            <column datatype='integer' name='[total_amount]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[transaction_id]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_2648679531450982401]' derivation='User' name='[usr:Calculation_2648679531450982401:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_2648679531451207682]' derivation='User' name='[usr:Calculation_2648679531451207682:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531451207682:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531450982401:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]&quot;</bucket>
+              <bucket>&quot;[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531451207682:qk]&quot;</bucket>
+              <bucket>&quot;[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531450982401:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='quantitative' column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]' included-values='in-range' />
+          <filter class='quantitative' column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531451207682:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]</column>
+            <column>[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531451207682:qk]</column>
+            <column>[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='315' />
+            <format attr='height' value='140' />
+            <format attr='color' value='#ffbe7d' />
+            <format attr='text-format' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]' value='c&quot; €&quot;#,##0;-&quot; €&quot;#,##0' />
+            <format attr='text-orientation' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]' value='0' />
+            <format attr='wrap' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]' value='auto' />
+            <format attr='text-align' data-class='subtotal' scope='cols' value='center' />
+            <format attr='vertical-align' data-class='subtotal' scope='cols' value='center' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='40' />
+            <format attr='font-size' data-class='subtotal' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='20' />
+            <format attr='color' data-class='subtotal' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='#4e79a7' />
+            <format attr='background-color' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='#e6e6e6' />
+            <format attr='vertical-align' data-class='subtotal' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='center' />
+            <format attr='text-align' data-class='subtotal' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='left' />
+            <format attr='text-align' data-class='subtotal' scope='cols' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='#4e79a7' />
+            <format attr='font-size' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' value='11' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='band-color' scope='rows' value='#a76997' />
+            <format attr='border-style' value='dotted' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='band-size' scope='rows' value='1' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-size' value='14' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[Multiple Values]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='36'>Æ&#10;</run>
+                <run fontsize='36'><![CDATA[<[federated.056m50p1bxk7p318zg1aw1msjyp0].[Multiple Values]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='top' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='0.77961325645446777' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{11D5EE7A-F7C4-4EC1-9063-076407F206A9}' />
+    </worksheet>
+    <worksheet name='Monthly Sales Trend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='retail_sales_cleaned' name='federated.056m50p1bxk7p318zg1aw1msjyp0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.056m50p1bxk7p318zg1aw1msjyp0'>
+            <column datatype='string' name='[month]' role='dimension' type='nominal' />
+            <column-instance column='[month]' derivation='None' name='[none:month:nk]' pivot='key' type='nominal' />
+            <column-instance column='[product_category]' derivation='None' name='[none:product_category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[product_category]' role='dimension' type='nominal' />
+            <column-instance column='[total_amount]' derivation='Sum' name='[sum:total_amount:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[total_amount]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:month:nk]'>
+            <groupfilter function='level-members' level='[none:month:nk]' />
+          </filter>
+          <manual-sort column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Beauty&quot;</bucket>
+              <bucket>&quot;Clothing&quot;</bucket>
+              <bucket>&quot;Electronics&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='quantitative' column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:year:qk]' included-values='all' />
+          <slices>
+            <column>[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:year:qk]</column>
+            <column>[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:month:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]' scope='rows' value='Total Sales (€)' />
+            <format attr='height' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:month:nk]' value='38' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' data-class='subtotal' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]' value='c#,##0&quot; €&quot;;-#,##0&quot; €&quot;' />
+            <format attr='wrap' field='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:month:nk]' value='on' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='color' value='#666666' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold='true'>📅 Month: &lt;Month&gt;</run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[🛍️ Category: <Product Category>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[💶 Total Sales: €<SUM(Total Amount)>]]></run>
+                <run>Æ&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-orientation' value='-90' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='size' value='0.95552486181259155' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:qk]</rows>
+        <cols>[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:month:nk]</cols>
+      </table>
+      <simple-id uuid='{C5E08F33-7E61-47BB-993B-1C106AEDA2AD}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' sizing-mode='range' />
+      <datasources>
+        <datasource caption='retail_sales_cleaned' name='federated.056m50p1bxk7p318zg1aw1msjyp0' />
+      </datasources>
+      <datasource-dependencies datasource='federated.056m50p1bxk7p318zg1aw1msjyp0'>
+        <column caption='Unique Customers' datatype='integer' name='[Calculation_2648679531451207682]' role='measure' type='quantitative'>
+          <calculation class='tableau' formula='COUNTD([customer_id])' />
+        </column>
+        <column datatype='string' name='[month]' role='dimension' type='nominal' />
+        <column-instance column='[month]' derivation='None' name='[none:month:nk]' pivot='key' type='nominal' />
+        <column-instance column='[total_amount]' derivation='Sum' name='[sum:total_amount:vtmax:qk]' pivot='key' type='quantitative' visual-totals='Max' />
+        <column datatype='integer' name='[total_amount]' role='measure' type='quantitative' />
+        <column-instance column='[Calculation_2648679531451207682]' derivation='User' name='[usr:Calculation_2648679531451207682:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='13' param='vert' type-v2='layout-flow' w='88500' x='10700' y='1000'>
+            <zone h='98000' id='8' param='horz' type-v2='layout-flow' w='88500' x='10700' y='1000'>
+              <zone fixed-size='845' h='98000' id='19' is-fixed='true' type-v2='layout-basic' w='88500' x='10700' y='1000'>
+                <zone h='65875' id='20' param='vert' type-v2='layout-flow' w='88500' x='10700' y='33125'>
+                  <zone h='32875' id='6' name='Monthly Sales Trend' w='88500' x='10700' y='33125'>
+                    <layout-cache minheight='201' type-h='scalable' type-w='cell' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='49' h='7125' id='9' is-fixed='true' name='Monthly Sales Trend' pane-specification-id='0' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]' type-v2='color' w='88500' x='10700' y='66000'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='199' h='25875' id='10' is-fixed='true' name='Category Breakdown' w='88500' x='10700' y='73125'>
+                    <layout-cache minwidth='220' type-h='fixed' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+                <zone fixed-size='211' h='32125' id='5' is-fixed='true' name='KPIs Overview' w='88500' x='10700' y='1000'>
+                  <layout-cache type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='65875' id='14' param='vert' type-v2='layout-flow' w='9900' x='800' y='33125'>
+            <zone h='34875' id='18' name='Monthly Sales Trend' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:month:nk]' type-v2='filter' values='database' w='9900' x='800' y='33125'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone h='8688' id='15' name='KPIs Overview' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531451207682:qk]' type-v2='filter' values='database' w='9900' x='800' y='5687'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='8250' id='16' name='KPIs Overview' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]' type-v2='filter' values='database' w='9900' x='800' y='14375'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='10500' id='17' name='KPIs Overview' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' type-v2='filter' values='database' w='9900' x='800' y='22625'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='4687' id='21' type-v2='text' w='9900' x='800' y='1000'>
+            <formatted-text>
+              <run>filters </run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1150' minheight='1150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='27' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='26' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone h='4687' id='21' type-v2='text' w='9900' x='800' y='1000'>
+                  <formatted-text>
+                    <run>filters </run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8688' id='15' name='KPIs Overview' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[usr:Calculation_2648679531451207682:qk]' type-v2='filter' values='database' w='9900' x='800' y='5687'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8250' id='16' name='KPIs Overview' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[sum:total_amount:vtmax:qk]' type-v2='filter' values='database' w='9900' x='800' y='14375'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='10500' id='17' mode='checkdropdown' name='KPIs Overview' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' type-v2='filter' values='database' w='9900' x='800' y='22625'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='249' h='32125' id='5' is-fixed='true' name='KPIs Overview' w='88500' x='10700' y='1000'>
+                  <layout-cache type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='34875' id='18' mode='checkdropdown' name='Monthly Sales Trend' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:month:nk]' type-v2='filter' values='database' w='9900' x='800' y='33125'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='255' h='32875' id='6' is-fixed='true' name='Monthly Sales Trend' w='88500' x='10700' y='33125'>
+                  <layout-cache minheight='201' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='49' h='7125' id='9' name='Monthly Sales Trend' pane-specification-id='0' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]' type-v2='color' w='88500' x='10700' y='66000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='199' h='25875' id='10' is-fixed='true' name='Category Breakdown' w='88500' x='10700' y='73125'>
+                  <layout-cache minwidth='220' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{582A8993-5111-474E-B8FE-0ED347D376A2}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='KPIs Overview'>
+      <cards>
+        <edge name='left'>
+          <strip size='100'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[:Measure Names]' show-morefewerbutton='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D90F0A73-9B47-40F2-BF50-E22B32A0F8EF}' />
+    </window>
+    <window class='worksheet' name='Monthly Sales Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='59'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='300'>
+            <card param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:year:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card pane-specification-id='0' param='[federated.056m50p1bxk7p318zg1aw1msjyp0].[none:product_category:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E85DD1C2-F9D8-4344-89B7-68992A94BEFC}' />
+    </window>
+    <window class='worksheet' name='Category Breakdown'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{6FCAF778-17D1-4802-B638-63D4120A275E}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Category Breakdown' />
+        <viewpoint name='KPIs Overview' />
+        <viewpoint name='Monthly Sales Trend'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{A6084679-03D0-4A57-B1F0-DD2CC12F0788}' />
+    </window>
+  </windows>
+</workbook>
